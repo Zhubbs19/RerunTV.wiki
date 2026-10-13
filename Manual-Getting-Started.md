@@ -14,6 +14,8 @@ Don't feel like you need to read this all at once. Most people just build their 
 
 **NOTE:** RerunTV is in beta. If something looks wrong, check HELP › WHAT'S NEW for recent changes, and report problems on the project's GitHub page.
 
+**NOTE:** RerunTV is vibe-coded: an AI coding agent wrote almost all of it under the direction of the project owner, and it has not had an independent code review or security audit. See the README on GitHub for details.
+
 ## 2.1 Setting Up Your First Channel
 
 **STEP 1:** Go to the LINEUP tab and click "+ ADD CHANNEL". A new, empty channel will show up.
@@ -30,10 +32,10 @@ Don't feel like you need to read this all at once. Most people just build their 
 
 ## 2.2 Trying RerunTV Without Your Own Media
 
-No library handy? The source code on GitHub includes a small generator, scripts/make-demo-library.js, that makes a gentle demo lineup of generated test video: slow soft colors, quiet tones, nothing copyrighted. It is not part of the installer, and it needs ffmpeg installed.
+No library handy? Each release on GitHub has RerunTV-demo-library.zip, a gentle demo lineup of generated test video: slow soft colors, quiet tones, nothing copyrighted.
 
-**STEP 1:** In a terminal in the project folder, run: node scripts/make-demo-library.js demo-library. Add --seconds 60 for shorter clips that generate faster.
+**STEP 1:** Download the zip from the Releases page on GitHub and unzip it somewhere permanent. (Developers can generate the same thing with scripts/make-demo-library.js, which needs Node and ffmpeg.)
 
 **STEP 2:** In the LINEUP tab, click "+ ADD CHANNEL" for each folder it created, use "ADD FOLDER" to point the channel at it, then click "START WATCHING".
 
-**TIP:** Adding --config followed by an empty folder also writes a ready-made channel lineup there, with the channel-change static and CRT flicker already turned off.
+**TIP:** The zip has a README.txt with these steps and suggested channel numbers.

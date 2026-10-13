@@ -28,13 +28,13 @@ In the `userData` folder next to the app. See [Installation](Installation).
 Yes: there is a TV mode with remote-driven setup, a LAN viewer, and an Android TV client in the repository. See [Headless, LAN and Remotes](Headless-LAN-and-Remotes).
 
 **Can I contribute?**
-Yes: bug reports and ideas are welcome as [issues](https://github.com/Zhubbs19/RerunTV/issues/new/choose). Pull requests are currently limited to collaborators, so open an issue first. See [Development](Development).
+Yes: questions and ideas are welcome in [Discussions](https://github.com/Zhubbs19/RerunTV/discussions), and bugs as [issues](https://github.com/Zhubbs19/RerunTV/issues/new/choose). Pull requests are currently limited to collaborators, so open an issue first. See [Development](Development).
 
 **Can I write my own plugin or theme?**
 Yes. See [Plugin Development](Plugin-Development).
 
-**Who built it?**
-RerunTV is built with Claude Code, directed by a single project owner: Claude writes the code, and the project owner sets direction, makes the product and architecture calls, and reviews and approves everything that ships.
+**Who built it? Is it vibe-coded?**
+Yes. An AI coding agent (Claude Code) wrote almost all of the code under the project owner's direction, and the project owner makes the product and architecture decisions and approves what ships. It is covered by automated tests, CI and static analysis, but it has not had an independent code review or a security audit. See [How This Project Is Built](How-This-Project-Is-Built).
 
 **What license is it under?**
 MIT. Third-party notices are in the repository's [THIRD_PARTY_NOTICES.md](https://github.com/Zhubbs19/RerunTV/blob/master/THIRD_PARTY_NOTICES.md).

@@ -25,8 +25,13 @@ All keys are listed on [Keyboard Controls](Keyboard-Controls).
 
 ## No media handy? Use the demo library
 
-RerunTV ships no video, so here is a generated demo lineup (five channels of synthetic test
-video and tones, nothing copyrighted). You need [ffmpeg](https://ffmpeg.org/download.html) on your PATH.
+RerunTV ships no video, so there is a generated demo lineup (five channels of synthetic test video and
+tones, nothing copyrighted).
+
+**Easiest:** download `RerunTV-demo-library.zip` from the [latest release](https://github.com/Zhubbs19/RerunTV/releases), unzip it
+somewhere permanent, and add each folder as a channel (the zip has a README.txt with the steps).
+
+**Or generate it yourself** from a source checkout. You need [ffmpeg](https://ffmpeg.org/download.html) on your PATH.
 
 ```bash
 npm install

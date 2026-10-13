@@ -30,6 +30,7 @@
 
 **Develop**
 - [Building from Source](Building-from-Source)
+- [How This Project Is Built](How-This-Project-Is-Built)
 - [Development](Development)
 - [Architecture](Architecture)
 - [Plugin Development](Plugin-Development)
