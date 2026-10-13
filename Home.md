@@ -37,7 +37,7 @@ still "correct" when you come back.
 
 ## Get help
 
-- [Troubleshooting](Troubleshooting) and the [FAQ](FAQ)
+- [Troubleshooting](Troubleshooting), the [FAQ](FAQ) and the [Roadmap and Known Issues](Roadmap-and-Known-Issues)
 - [Report a bug or ask for a feature](https://github.com/Zhubbs19/RerunTV/issues/new/choose)
 - Security issues: [Security](Security) (please report privately)
 

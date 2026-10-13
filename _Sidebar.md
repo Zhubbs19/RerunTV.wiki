@@ -26,6 +26,7 @@
 **Help**
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
+- [Roadmap and Known Issues](Roadmap-and-Known-Issues)
 
 **Develop**
 - [Building from Source](Building-from-Source)

@@ -57,4 +57,6 @@ Read [CONTRIBUTING.md](https://github.com/Zhubbs19/RerunTV/blob/master/CONTRIBUT
 
 The repository has a pull request template, issue forms, Dependabot updates, CodeQL scanning, and a CI workflow.
 
+Maintainers: the release checklist is [RELEASING.md](https://github.com/Zhubbs19/RerunTV/blob/master/RELEASING.md).
+
 More: [Architecture](Architecture) · [Plugin Development](Plugin-Development) · [Building from Source](Building-from-Source)
