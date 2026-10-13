@@ -27,6 +27,9 @@ In the `userData` folder next to the app. See [Installation](Installation).
 **Can I use it on a TV?**
 Yes: there is a TV mode with remote-driven setup, a LAN viewer, and an Android TV client in the repository. See [Headless, LAN and Remotes](Headless-LAN-and-Remotes).
 
+**Can I contribute?**
+Yes: bug reports and ideas are welcome as [issues](https://github.com/Zhubbs19/RerunTV/issues/new/choose). Pull requests are currently limited to collaborators, so open an issue first. See [Development](Development).
+
 **Can I write my own plugin or theme?**
 Yes. See [Plugin Development](Plugin-Development).
 

@@ -8,8 +8,10 @@ The git history was filtered before this repository was made public, to remove p
 third-party material that had been used for private testing. Commits, order and dates are otherwise
 unchanged.
 
-Contributions are welcome — see [CONTRIBUTING.md](https://github.com/Zhubbs19/RerunTV/blob/master/CONTRIBUTING.md). Third-party licenses
-are listed in [THIRD_PARTY_NOTICES.md](https://github.com/Zhubbs19/RerunTV/blob/master/THIRD_PARTY_NOTICES.md).
+Bug reports and ideas are welcome as [issues](https://github.com/Zhubbs19/RerunTV/issues/new/choose).
+Pull requests are currently limited to collaborators (open an issue first); see
+[CONTRIBUTING.md](https://github.com/Zhubbs19/RerunTV/blob/master/CONTRIBUTING.md). Third-party licenses are listed in
+[THIRD_PARTY_NOTICES.md](https://github.com/Zhubbs19/RerunTV/blob/master/THIRD_PARTY_NOTICES.md).
 
 ## The one rule that matters most
 
@@ -45,7 +47,7 @@ The choices that shaped the codebase (the full reasoning is in [`docs/design/`](
 
 ## Contributing
 
-Read [CONTRIBUTING.md](https://github.com/Zhubbs19/RerunTV/blob/master/CONTRIBUTING.md) and the [Code of Conduct](https://github.com/Zhubbs19/RerunTV/blob/master/CODE_OF_CONDUCT.md). In short:
+Read [CONTRIBUTING.md](https://github.com/Zhubbs19/RerunTV/blob/master/CONTRIBUTING.md) and the [Code of Conduct](https://github.com/Zhubbs19/RerunTV/blob/master/CODE_OF_CONDUCT.md). **Bug reports, ideas and questions are welcome as issues. Pull requests are currently limited to collaborators**, so open an issue first to propose a change. In short, for a change:
 
 - Keep changes focused and add or update a test when behavior changes.
 - Match the surrounding code.
