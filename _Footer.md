@@ -1,0 +1,1 @@
+RerunTV is MIT licensed, in beta, and not affiliated with any broadcaster, network or studio. [Releases](https://github.com/Zhubbs19/RerunTV/releases) · [Issues](https://github.com/Zhubbs19/RerunTV/issues) · [Repository](https://github.com/Zhubbs19/RerunTV)
