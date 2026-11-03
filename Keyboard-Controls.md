@@ -27,6 +27,7 @@
 | `J` | Start the current show over from the beginning |
 | `O` | Open the logo / layout editor for the tuned channel |
 | `[` `]` | Jump to the previous/next commercial break (time machine only) |
+| `Q` | Skip the commercial break that is playing (the show resumes where it left off) |
 | `B` | Trigger a breaking-news overlay on demand |
 | `K` | Toggle closed captions |
 | `SHIFT` + `↑`/`↓` | Jump between favorite channels |

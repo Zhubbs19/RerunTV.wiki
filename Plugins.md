@@ -1,6 +1,6 @@
 # Plugins
 
-Much of what RerunTV does comes from plugins: every special channel, the overlays, the remote control, weather and show-info lookups, even the themes. The app ships **51 bundled plugins** (26 features and 25 theme packs, listed on [Themes](Themes)). Turn any of them on or off in **Setup > PLUG-INS**; a change takes effect after a restart.
+Much of what RerunTV does comes from plugins: every special channel, the overlays, the remote control, weather and show-info lookups, even the themes. The app ships **54 bundled plugins** (27 features and 27 theme packs, listed on [Themes](Themes)). Turn any of them on or off in **Setup > PLUG-INS**; a change takes effect after a restart.
 
 Plugins that need more than basic access (talking to the network, starting a program, opening a port) list exactly what they need, and you approve it before they run. A plugin that asks for approval again after an update has changed its permissions or been renamed: check the list and approve it again.
 
@@ -45,7 +45,8 @@ Plugins that need more than basic access (talking to the network, starting a pro
 | Plugin | What it does | Runs isolated | Needs permission to |
 | --- | --- | --- | --- |
 | **NOAA Weather & EAS** | Fetches active weather alerts and forecasts from api.weather.gov (NOAA/NWS) for the real EAS interrupt feature and the AUX weather channel. | yes | talks to the app |
-| **TMDB Metadata** | Looks up movie/TV metadata (poster, description, cast) from TheMovieDB for the TITLES tab's MATCH TMDB feature. | yes | talks to the app |
+| **TMDB Metadata** | Looks up movie/TV metadata (poster, description, cast) from TheMovieDB for the TITLES tab's MATCH button. | yes | talks to the app, internet |
+| **TVmaze Episodes** | Fills in TV episode titles, synopses and series names on the TITLES tab, and records each episode's original air date and network, from TVmaze. | yes | talks to the app, internet |
 | **Cast to TV** | Mirrors the complete RerunTV window or a selected desktop display to one Chromecast/Google TV, with lower-latency program-only casting as a fallback. | no | talks to the app, network, system actions |
 | **Companion App** | Unified responsive control surface for the Android Companion and any phone browser — full remote and guide navigation, Time Machine, channel management, live alerts/ticker, every box-wide and plugin setting, and channel-folder… | no | talks to the app, network |
 | **FFmpeg Transcode** | Publishes a resolved ffmpeg binary's path for other features to spawn: core video-codec compatibility transcode, party channel thumbnail capture, and any plugin that pipes live audio through it. | yes | - |

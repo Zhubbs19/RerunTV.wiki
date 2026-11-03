@@ -10,6 +10,8 @@ The box has two separate volume levels — CONTENT (your shows) and COMMERCIAL/B
 
 **NOTE:** Any individual channel or block can set its own volume, which always overrides the two sliders above.
 
+VOLUME LEVELER (PICTURE & SOUND › VOLUME) evens out loud and quiet files. ON evens them out; CONSISTENT brings every show and commercial to one slightly lower common volume, so a loud ad no longer jumps out and a quiet file is not stuck below the rest. Each file is measured once in the background.
+
 VINTAGE CRT AUDIO FILTER & SFX softens the sound a bit and can add a faint hum and mechanical click sounds, for that old-TV-speaker feel.
 
 ## 6.2 The Companion App (Phone Browser Page)
@@ -50,6 +52,8 @@ CONNECTED DEVICES shows every remote, viewer, and party guest currently active o
 
 **TIP:** Give an important backup a LABEL (like "before reorganizing cartoons") and PIN it so automatic rotation never removes it. PREVIEW shows channel, title-count, schedule, and box-setting differences before you restore.
 
+A few big changes save a named restore point first, without you asking: importing a config, settings or channel, applying a channel preset, and relinking a folder.
+
 ## 6.7 Opt-In Library Synchronization
 
 LIBRARY SYNC is off by default. When enabled, it checks only the folders already linked to your channels, either after startup or at your chosen interval, and adds new titles automatically.
@@ -75,3 +79,55 @@ In SYSTEM, the UPDATE POLICY setting decides when updates happen: BEFORE APP OPE
 Your channels and settings live in the userData folder next to the app, and a backup is taken before an update installs, so an update keeps your lineup.
 
 **NOTE:** Beta installers are not code-signed, so Windows SmartScreen may warn the first time you run one. Choose "More info" and then "Run anyway" if you downloaded it from the project's own GitHub releases page.
+
+## 6.10 Shutting Down the PC From the Box
+
+If RerunTV is the only thing your computer does, you can turn the whole PC off from the couch. It is off by default.
+
+Switch on ALLOW SHUTTING DOWN THE PC FROM RERUNTV (SYSTEM › POWER). The TV menu then has SHUT DOWN PC, and so does the companion remote. Both ask first, then count down 20 seconds on the screen and on the phone, with CANCEL on either.
+
+A second switch, SHUT DOWN THE PC WHEN THE BOX IS TURNED OFF, makes the box's own power-off (P, the remote's power button, or the TV menu) shut the computer down too.
+
+**NOTE:** AUTO STANDBY and the screen turning itself off never shut the PC down, only a power-off you choose.
+
+## 6.11 Profiles, Recordings and Watching Together
+
+The HOUSEHOLD section is for sharing the box. WHO'S WATCHING holds a profile per person: favorites, hidden channels, reminders, recordings, resume points and viewing history belong to the selected profile, while the channels and programming stay shared.
+
+MY SHOWS & DVR lists what this profile has asked to record. In the guide, pick a program and choose RECORD ONCE or RECORD SERIES. Click QUOTA to cap the space recordings use, KEEP to hold only the newest few episodes of each series, and SIMULATED TUNERS to limit how many recordings can happen at once, the way a real DVR could.
+
+WATCH TOGETHER starts a shared session that another screen on your network can JOIN, so both stay on the same channel.
+
+PARENTAL LOCK asks for a four-digit PIN before tuning to a channel or rating you restrict. CAUTION: The PIN starts as 1234, so change it before you rely on it.
+
+## 6.12 The Media Library: Catalogue, Review and Smart Channels
+
+LIBRARY keeps a catalogue of every file in the folders your channels use, so you can tag and find things without digging through folders.
+
+CATALOGUE lists your linked folders. SCAN looks for new and changed files, and UPDATE LOCATION… fixes the paths if you moved a whole folder yourself. Nothing on your disk is ever moved, renamed or deleted from here.
+
+REVIEW shows tag suggestions grouped by series or folder, so one decision covers a whole show. It can also READ NFO & TAGS so its suggestions use a show's real name. Accepting a suggestion only changes the catalogue; what airs doesn't change until you rebuild a smart channel.
+
+SMART CHANNELS build a channel from a saved search over the catalogue, like "sitcoms from the 90s." Make one with NEW SAVED QUERY, then BUILD CHANNEL…, and REBUILD… later to pick up new matches. You always see a preview of what will change on air first. With REBUILD SMART CHANNELS AFTER A SCAN on, a rebuild happens by itself only when what's on right now can stay on; anything else waits there for you.
+
+## 6.13 Channel Presets
+
+A CHANNEL PRESET (LIBRARY › PRESETS) is a whole channel described by what it should be, not by file paths: which kinds of programs, when they air, what plays in the breaks, and what shows on screen. RerunTV fills it from your own library.
+
+Each preset shows how much of your library fits it. Building a channel from one previews the result first, and the whole thing is a single undo step. Built-in presets include MUSIC VIDEOS (shuffled around the clock, with the artist and song shown as each video starts) and CHRISTMAS TV.
+
+The preset creator lets you make your own: slots of programs by kind, genre, era, series or tag; weekly or date-range blocks or a 24/7 loop; ads that play only on that channel; shuffle; and the artist / song card. Start from scratch, from an existing channel, from an imported file, or by customizing a built-in one.
+
+**TIP:** + ADD CHANNEL on the CHANNELS list offers the same presets, so a new channel can start from one.
+
+## 6.14 The Video Splicer
+
+Got an old tape or a rip with shows, commercials and bumpers all run together? The SPLICER (LIBRARY › SPLICER) cuts it into separate clips, sorted by length into episodes, commercials and bumpers. The recording itself is never changed.
+
+**STEP 1:** Pick the recording under SPLIT A RECORDING. PREVIEW CUTS finds the cuts (black frames, silence, hard picture changes) and opens them in an editor; REVIEW CUTS adds a before-and-after picture of every cut; SPLIT cuts straight away with no editing.
+
+**STEP 2:** In the editor, add, nudge or drop cuts, merge clips, name them, and say where each one goes. It can also find commercials that aired twice. Then choose SPLIT THESE CLIPS.
+
+**STEP 3:** Send the clips straight into RerunTV: episodes onto a channel, commercials and bumpers into the ad pool. COMBINE CLIPS does the opposite and joins clips into one file.
+
+**NOTE:** The Splicer needs FFmpeg (see the FFmpeg Transcode plugin). Runs wait in a queue and carry on while you do other things.

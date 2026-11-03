@@ -122,5 +122,6 @@ The larger reworks each started as a numbered design document in the repository:
 - [10 — Eras as a presentation layer](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/10-eras-presentation-layer.md)
 - [11 — Guide and time machine](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/11-guide-and-time-machine.md)
 - [Design implementation audit — 2026-09-15](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/12-remaining-work-audit-2026-09-15.md)
+- [13. The cable-guide layout](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/13-cable-guide-layout.md)
 
 Next: [Development](Development) · [Plugin Development](Plugin-Development)

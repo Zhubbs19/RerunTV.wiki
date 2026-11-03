@@ -11,6 +11,8 @@ A theme re-skins the program guide, the on-screen banners and the setup screen. 
 | **Analog Barker (Early 90s Amber)** | early-90s analog character-generator look — black background, amber phosphor accent, hard-cut flat panels. *(+ border)* |
 | **Aqua Grid '06** | mid-2000s cable UI with cyan chrome, pale channel rails, dense ruled listings, and lime selection. |
 | **Cable Box OSD (Analog Teletext)** | a literal early-90s analog cable box on-screen menu — blocky type, saturated primaries, chunky beveled 3D buttons instead of flat modern ones. |
+| **Cable Guide Classic '05** | Cable-guide layout, Classic skin: royal-blue screens, rounded pill buttons, a pale-yellow focus bar and whole program cells coloured by category. |
+| **Cable Guide HD '15** | Cable-guide layout, HD skin: near-black screens, flat square buttons, a solid blue focus bar and a thin colour edge for each program category. |
 | **Cloud Guide '16** | modern cloud-era cable UI with dark content cards, blue interaction, spacious focus targets, and restrained motion. |
 | **Cobalt Grid '03** | early-2000s deep navy guide with amber-yellow selection, aqua channel rails, and remote-color-button hints. |
 | **Dark Grid '12** | compact black-and-blue cable guide with thin rules, high information density, cyan focus, and restrained chrome. |

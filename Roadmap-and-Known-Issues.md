@@ -5,13 +5,15 @@ RerunTV is in **beta**. This page is upfront about what is planned and what is l
 ## Planned
 
 - **Code signing** for the Windows installers, so SmartScreen stops warning. This needs a certificate and a validated publisher; the plan is to apply to an open-source signing program.
-- **An Electron upgrade** to the next major version, with a full test pass first. The runtime affects the sandboxed preload, the `app://» protocol and the plugin processes, so it will not be merged on a version bump alone.
 
 ## Recently added
 
-- **A demo pack on every release**: `RerunTV-demo-library.zip` holds generated, copyright-free test video, so you can try RerunTV without Node, ffmpeg or any media of your own.
-- **An installer smoke test in CI**: every push builds the real installer, installs it silently and launches it, so a broken package is caught before a release.
-- **Discussions** for questions, ideas and show-and-tell.
+- **A cable-box layout** in two skins, HD and Classic, modelled on a mid-2000s digital cable box. New installs start on HD. See [Manual: Picture, Sound, Guide and Theme](Manual-Picture-Sound-and-Themes).
+- **Program details from many sources**: .nfo files and tags in your own files, TMDB matches down to the episode, and the new TVmaze Episodes plugin. See [Manual: Channels](Manual-Channels).
+- **Broadcast timing**: breaks that land on a show's fades to black, end credits sped up from where they really start, and programs fitted to half-hour and hour slots. See [Manual: Programming](Manual-Programming).
+- **Channel presets** and the built-in **Video Splicer** under LIBRARY. See [Manual: Household, Library and System](Manual-Household-Library-and-System).
+- **Electron 45**, and plugins that start side by side so the app opens sooner.
+- **A demo pack on every release** and an **installer smoke test in CI**.
 
 ## Known limitations
 

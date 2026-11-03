@@ -49,7 +49,7 @@ Read [CONTRIBUTING.md](https://github.com/Zhubbs19/RerunTV/blob/master/CONTRIBUT
 - Match the surrounding code.
 - **Never add copyrighted media, logos, trademarked branding or real network schedules.** Use made-up names in fixtures and examples.
 - Report security issues privately ([Security](Security)).
-- If a change is visible to users, add a dated entry to the in-app *What's New* (the `CHANGELOG` in `renderer/js/setup/settings.js`).
+- If a change is visible to users, add a dated entry to the in-app *What's New* (the `CHANGELOG` in `renderer/js/setup/help.js`).
 
 The repository has a pull request template, issue forms, Dependabot updates, CodeQL scanning, and a CI workflow.
 
