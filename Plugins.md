@@ -1,6 +1,6 @@
 # Plugins
 
-Much of what RerunTV does comes from plugins: every special channel, the overlays, the remote control, weather and show-info lookups, even the themes. The app ships **54 bundled plugins** (27 features and 27 theme packs, listed on [Themes](Themes)). Turn any of them on or off in **Setup > PLUG-INS**; a change takes effect after a restart.
+Much of what RerunTV does comes from plugins: every special channel, the overlays, the remote control, weather and show-info lookups, even the themes. The app ships **40 bundled plugins** (27 features and 13 theme packs, listed on [Themes](Themes)). Turn any of them on or off in **Setup > PLUG-INS**; a change takes effect after a restart.
 
 Plugins that need more than basic access (talking to the network, starting a program, opening a port) list exactly what they need, and you approve it before they run. A plugin that asks for approval again after an update has changed its permissions or been renamed: check the list and approve it again.
 

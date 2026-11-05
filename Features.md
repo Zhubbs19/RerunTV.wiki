@@ -111,10 +111,10 @@
   yellow focus), modelled on a mid-2000s digital cable box: the guide keeps live TV in its corner,
   a channel banner and Mini Guide over the picture, Quick and Main menus, Search with an on-screen
   keyboard, Listings by Channel, Messages, and a matching Channel Setup. New installs start on HD.
-- **27 themes** spanning six decades of TV/cable-box UI — from a 1978 wood-console
-  set through dense SD grids, metallic late-2000s menus, widescreen preview guides, and
-  modern streaming design languages. Themes can change guide density, preview composition, focus behavior,
-  palette, SFX, and (where it fits the era) a physical border/bezel image.
+- **13 themes** spanning five decades of TV/cable-box UI — from a 1970s wood-console set
+  through an '80s UHF public-access look, a '94 scrolling guide, '90s network and early-2000s
+  satellite menus, the two cable-box skins above, and a 2016-style cloud guide. Themes can change guide
+  density, preview composition, focus behavior, palette, SFX, and (where it fits the era) a physical border/bezel image.
 
 **Shipped as plugins** (install/remove from the **PLUGINS** tab — drop a folder in, or
 install a `.zip` — or write your own, see [`PLUGIN_DEVELOPMENT.md`](https://github.com/Zhubbs19/RerunTV/blob/master/PLUGIN_DEVELOPMENT.md)):

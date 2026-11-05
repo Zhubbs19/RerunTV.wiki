@@ -44,4 +44,4 @@ Press N to start SCAN. The box holds on each channel for about eight seconds and
 
 SYSTEM › DIAGNOSTICS keeps a VIEWING HISTORY: one row for each programme that actually reached the screen, with an estimated watch time and your most-watched channel and programme.
 
-That log lives in its own file, separate from your channel configuration. It is never included in a config backup or export, which also means CLEAR HISTORY cannot be undone by restoring a backup. Turn the whole thing off with the checkbox on that panel if you would rather nothing were logged.
+That log lives in the box's database (rerun.db in the userData folder), separate from your channel configuration, and keeps up to 50,000 programmes. It is never included in a config backup or export, which also means CLEAR HISTORY cannot be undone by restoring a backup. Turn the whole thing off with the checkbox on that panel if you would rather nothing were logged.
