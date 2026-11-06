@@ -74,6 +74,6 @@ TVMAZE (the TVmaze Episodes plugin) fills in episode titles, synopses and series
 
 A match belongs to the file, not the channel: every channel and block that plays the same file gets it too.
 
-Press I while watching to see what was found: the series, the episode, the poster, the cast and when it first aired. Prefer it without the cast and air date? Turn off Cast and air date on program info under GUIDE & THEME.
+Press I while watching to see what was found: the series, the episode, the poster, the cast and when it first aired. Prefer it without the cast and air date? Turn off Cast and air date on program info under GUIDE & TIME MACHINE › GUIDE.
 
 **NOTE:** The two lookup plugins reach the internet, so each asks for your approval before its first use. Their settings are on the PLUG-INS tab.

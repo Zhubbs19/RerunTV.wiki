@@ -14,7 +14,7 @@ Press Ctrl+K, or the SEARCH button, to search everything on this screen — sett
 
 **TIP:** You can also get around this whole screen with just the keyboard. Arrow keys (or J and K) move between sections and list rows, Enter selects a row and Enter again moves into its editor, Esc goes back to the list, Delete removes, and Ctrl+Enter starts watching.
 
-Press G and then a letter to jump to a section: C Channels, P Programming, L Library, S Picture & Sound, G Guide & Theme, H Household, Y System, U Plug-ins, ? Help.
+Press G and then a letter to jump to a section: C Channels, P Breaks (programming), L Library, S Picture & Sound, G On Screen, T Guide & Time Machine, H Household, Y System, U Plug-ins, ? Help.
 
 ## 8.2 Searching the Guide and Reminders
 
@@ -24,7 +24,7 @@ The button next to the guide's search switches which channels the guide lists: A
 
 SET REMINDER creates a local reminder. When the viewing clock reaches the program, a toast offers TUNE NOW or DISMISS; reminders follow the time-machine clock just like the schedule itself.
 
-Everything you have pending is listed under PROGRAM REMINDERS in GUIDE & THEME. Remove one you set by mistake, or clear the lot. Each reminder tidies itself up a few minutes after its program ends.
+Everything you have pending is listed under PROGRAM REMINDERS in GUIDE & TIME MACHINE. Remove one you set by mistake, or clear the lot. Each reminder tidies itself up a few minutes after its program ends.
 
 Two options live with that list. TUNE AUTOMATICALLY changes the channel for you the moment a reminder comes due. The desktop-notification option covers the case this box is built for — still broadcasting behind whatever you are actually working in, where an on-screen toast is invisible. It only fires when the RerunTV window is not the one you are looking at.
 

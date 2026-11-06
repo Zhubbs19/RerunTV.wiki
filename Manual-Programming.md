@@ -36,12 +36,12 @@ The pool inspector shows which bumper and ad entries are eligible. FORCE ON TV p
 
 Three options make a channel run more like a real station. All of them are off until you turn them on.
 
-LINE UP MID-SHOW BREAKS WITH FADES (PROGRAMMING › CADENCE & PRESETS) moves each break inside a show to the nearest fade to black, within 3 minutes by default, so a break lands where the show was really cut for commercials instead of in the middle of a scene. A break with no fade nearby stays where it was.
+LINE UP MID-SHOW BREAKS WITH FADES (BREAKS › CADENCE & PRESETS) moves each break inside a show to the nearest fade to black, within 3 minutes by default, so a break lands where the show was really cut for commercials instead of in the middle of a scene. A break with no fade nearby stays where it was.
 
 **STEP 1:** First the shows have to be read once to find their fades. FIND FADES on that same page does every show on channels that break inside shows; FIND ACT BREAKS on a channel's TITLES page does just the files you pick. Expect about half a minute per episode and a few minutes per film. You can stop and pick up later.
 
 SPEED UP END CREDITS (a channel's BREAKS › END CREDITS) plays the credits fast while the screen promotes what's on next, the way networks squeeze credits to the side. Choose from four layouts. The same reading that finds fades also finds where a film's credits really start, so the speed-up begins there instead of a fixed time before the end.
 
-FIT PROGRAMS TO TIME SLOTS (box-wide under PROGRAMMING › CADENCE & PRESETS › FIT TO TIME SLOTS, or per channel under BREAKS) makes every program end on the next half hour or hour. A program that runs a little long is shortened by speeding up its credits, then by playing it slightly fast, within limits you set, and opens with a formatted-for-television card. One that runs short gets breaks to fill the gap, from your ad pool or as placeholder slots.
+FIT PROGRAMS TO TIME SLOTS (box-wide under BREAKS › FIT TO TIME SLOTS, or per channel under BREAKS) makes every program end on the next half hour or hour. A program that runs a little long is shortened by speeding up its credits, then by playing it slightly fast, within limits you set, and opens with a formatted-for-television card. One that runs short gets breaks to fill the gap, from your ad pool or as placeholder slots.
 
 **TIP:** Keep PLAY A PROGRAM FASTER BY AT MOST at 5% or below. Stations really did this, but above that voices start to sound rushed.

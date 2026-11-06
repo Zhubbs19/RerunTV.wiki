@@ -16,7 +16,7 @@ Press V any time to cycle through picture-color presets (P is POWER), or press A
 
 ## 5.2 Themes and the Channel Logo
 
-GUIDE THEME (GUIDE & THEME › THEME) changes the whole look and feel of your box in one click — the channel-change animation, the idle screensaver, the sound effects, the on-screen guide, and the picture's color, all at once, not just a color swap.
+GUIDE THEME (ON SCREEN › THEME) changes the whole look and feel of your box in one click — the channel-change animation, the idle screensaver, the sound effects, the on-screen guide, and the picture's color, all at once, not just a color swap.
 
 CHANNEL LOGO shows a small logo in a corner of the screen while you're watching. TIP: Leave it in the same spot long enough and it develops a faint "burn-in" ghost, just like a real old TV — that's intentional, not a bug.
 
@@ -26,7 +26,7 @@ Two of the themes do more than change colors: CABLE GUIDE HD '15 and CABLE GUIDE
 
 On this layout the guide keeps live TV playing in its corner. The channel banner and a Mini Guide sit over the picture, MENU opens a Quick Menu and then the Main Menu, and I opens a full program page with its actions as icons.
 
-It has a few pages of its own: SEARCH with an on-screen keyboard (each show is listed once with how many times it airs; turn off Group search results by show under GUIDE & THEME for the old list of every airing), LISTINGS BY CHANNEL, and MESSAGES, which holds your reminders and any downloaded update. An envelope in the corner counts them.
+It has a few pages of its own: SEARCH with an on-screen keyboard (each show is listed once with how many times it airs; turn off Group search results by show under GUIDE & TIME MACHINE › GUIDE for the old list of every airing), LISTINGS BY CHANNEL, and MESSAGES, which holds your reminders and any downloaded update. An envelope in the corner counts them.
 
 This setup screen changes too: it shows the setting you are on and what it does at the top, instead of a line of help under every row.
 
