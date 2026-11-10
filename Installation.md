@@ -1,6 +1,11 @@
 # Installation
 
-Windows installers are on the [Releases page](https://github.com/Zhubbs19/RerunTV/releases).
+Windows installers and an experimental Linux AppImage are on the [downloads page](https://zhubbs19.github.io/RerunTV/#/downloads), along with the changelog.
+
+**Linux.** Mark the AppImage executable (`chmod +x RerunTV-<version>-x86_64.AppImage`) and run it. It does not
+update itself, your channels are kept in `~/.config/RerunTV`, and features that need FFmpeg use the one from
+your package manager. Starting at sign-in is Windows-only for now. Where the system blocks Chromium's sandbox,
+as Ubuntu does by default since 24.04, the AppImage starts without it.
 
 **The installers are not code-signed yet.** Windows SmartScreen will probably show "Windows protected
 your PC" the first time you run one, and your browser may ask you to confirm the download. That is
