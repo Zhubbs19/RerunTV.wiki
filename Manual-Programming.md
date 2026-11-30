@@ -38,7 +38,7 @@ Three options make a channel run more like a real station. All of them are off u
 
 LINE UP MID-SHOW BREAKS WITH FADES (BREAKS › CADENCE & PRESETS) moves each break inside a show to the nearest fade to black, within 3 minutes by default, so a break lands where the show was really cut for commercials instead of in the middle of a scene. A break with no fade nearby stays where it was.
 
-**STEP 1:** First the shows have to be read once to find their fades. FIND FADES on that same page does every show on channels that break inside shows; FIND ACT BREAKS on a channel's TITLES page does just the files you pick. Expect about half a minute per episode and a few minutes per film. You can stop and pick up later.
+**STEP 1:** First the shows have to be read once to find their fades. FIND FADES on that same page does every show on channels that break inside shows; AUTO-FILL › Find act breaks and end credits on a channel's TITLES page does just the files you pick. Expect about half a minute per episode and a few minutes per film. You can stop and pick up later.
 
 SPEED UP END CREDITS (a channel's BREAKS › END CREDITS) plays the credits fast while the screen promotes what's on next, the way networks squeeze credits to the side. Choose from four layouts. The same reading that finds fades also finds where a film's credits really start, so the speed-up begins there instead of a fixed time before the end.
 

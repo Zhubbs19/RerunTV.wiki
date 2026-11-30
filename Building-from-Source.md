@@ -22,7 +22,7 @@ On first launch you'll land on the **Channel Setup** screen.
    recursively and reads each file's duration — this takes a moment on large folders.
    Click **+ ADD FOLDER** to merge in more folders on the same channel — everything
    plays from one combined loop. Open **FOLDERS (N)** to see what's assigned and
-   remove one.
+   remove one. Click **+ ADD PHOTOS** to add a folder of photos as a slideshow.
 4. Repeat as desired, then click **START WATCHING**.
 
 Setup is saved to Electron's app-data folder. Press **S** any time to go back.

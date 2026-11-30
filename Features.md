@@ -4,6 +4,15 @@
 
 - **Multi-folder channels** — merge several folders into one channel's loop; add/remove
   them independently without rescanning the rest
+- **Photo slideshows** — **+ ADD PHOTOS** adds a folder of photos (JPG, PNG, GIF, WebP, BMP)
+  to a channel as one slideshow program: one entry in the guide, a few seconds per photo
+  (set per slideshow), and breaks, tune-in and the time machine land on the right photo like
+  any other show. Dropping a folder that has only photos onto the lineup makes a photo
+  channel. **RESCAN PHOTOS** picks up photos added to the folder later. Each slideshow can
+  have background music (**MUSIC FOLDER…** or **ONE SONG…**), looped for as long as it airs and,
+  like the photos, picked up mid-song where it would really be when you tune in. **SHUFFLE**
+  plays the songs in a new order on every pass, and the music has its own volume under the
+  box's
 - **Sub-channels (opt-in)** — switch on ALLOW SUB-CHANNELS at the bottom of the LINEUP tab
   and a channel can sit at `7.1` / `7.2` the way a digital broadcast sub-channel does; type
   `7`, `.`, `1` on the keypad to tune one. Off by default, so ordinary channel numbers keep
@@ -35,7 +44,9 @@
   carve out an ad-free/ad-different stretch of the day without changing content)
 - **Breaks at the fades** (opt-in) — mid-show breaks move to the nearest fade to black, so a
   break lands where the show was cut for commercials instead of mid-scene. Each file is read
-  once (FIND FADES / FIND ACT BREAKS) to find its fades and where its end credits start
+  once (FIND FADES, or TITLES › AUTO-FILL › Find act breaks) to find its fades and where its
+  end credits start, and a title's DETAILS can set where its credits start by hand (a time
+  like 21:35, or a time before the end)
 - **Sped-up end credits** — a squeeze-back that plays the credits fast beside an "up next"
   promo, in four layouts, starting where a film's credits really begin
 - **Fit to time slots** (opt-in, per channel or box-wide) — every program ends on the next
@@ -55,7 +66,7 @@
   missing titles, and unambiguous renames; automatic removal remains separately opt-in
 - **Program details from your files** — episode titles, descriptions, ratings, series names
   and posters read from `.nfo` files beside your media and from tags inside the files
-  (READ NFO & TAGS, or LIBRARY › SYNC for every channel); only empty details are filled
+  (TITLES › AUTO-FILL, or LIBRARY › SYNC for every channel); only empty details are filled
 - **Media library** (LIBRARY) — a catalogue of every linked file, tag suggestions grouped by
   series, and smart channels built from a saved search, always previewed before anything on
   air changes. Nothing on disk is moved or renamed

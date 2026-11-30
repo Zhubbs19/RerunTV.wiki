@@ -66,7 +66,7 @@ Only one decimal place is allowed. 7.1 is a channel, 7.12 is not.
 
 A guide full of file names is no fun, so the TITLES page has a few ways to fill in the real details. They only fill in what's empty, so nothing you typed yourself gets overwritten.
 
-READ NFO & TAGS reads what is already on your disk: the .nfo files that media centers and library managers write next to your videos, and the tags stored inside the files themselves. It also picks up a poster sitting beside your media (a file's own -poster or -thumb image, or a poster.jpg or folder.jpg in its folder). To do every channel at once, or to fill in new files as they arrive, use LIBRARY › SYNC › DETAILS FROM YOUR FILES.
+AUTO-FILL › Read NFO files and embedded tags (on a channel’s TITLES page) reads what is already on your disk: the .nfo files that media centers and library managers write next to your videos, and the tags stored inside the files themselves. It also picks up a poster sitting beside your media (a file's own -poster or -thumb image, or a poster.jpg or folder.jpg in its folder). To do every channel at once, or to fill in new files as they arrive, use LIBRARY › SYNC › DETAILS FROM YOUR FILES.
 
 MATCH looks a title up on TheMovieDB (the TMDB Metadata plugin, which needs a free API key). A file with a season and episode in its name, like S02E01, gets that episode's own title, description and air date; a feature-length file is matched to a film. A year in the name is used to pick the right version. MATCH FOR SELECTED does many rows at once and looks each show up only once.
 
