@@ -145,3 +145,15 @@ S, the setup button or a menu then opens setup in its own window on a screen tha
 Its other settings: DESK MONITOR picks the screen; OPEN SETUP THERE FROM chooses keyboard and mouse only (a remote or controller still opens setup on the TV), everything, or only the SETUP ON THE DESK button in the TV menu; OPEN IT WHEN RERUNTV STARTS keeps it beside the TV from the start; WHEN THE DESK WINDOW CLOSES keeps the TV on what it is showing or takes it back to live.
 
 **NOTE:** These settings can only be changed on the computer itself, not from the companion app or another device.
+
+## 6.16 On Demand and the DVR Screens
+
+ON DEMAND (Main Menu, Quick Menu, TV menu, or CH 1000) rents titles from your media library the way a cable box did. Browse NEW RELEASES, MOVIES and TV SHOWS by category, PREMIUM CHANNELS (each of your channels' titles, included with the channel), KIDS, CATEGORIES and A-Z. OK on a title shows its details; ORDER starts it at once.
+
+MY RENTALS keeps each rental until it runs out (24 hours unless you change it), so you can stop and come back with RESUME or RESTART. A show's episodes can also be ordered together as a package, and WATCH A PREVIEW plays part of a title before you order it. NOTE: Prices are pretend. Nothing is ever charged.
+
+While a rental plays, OK or Space pauses, ◀ ▶ skip back 10 seconds or ahead 30, and Back stops. Rentals belong to the selected profile, and its rating limits apply.
+
+DVR (same menus) lists MY RECORDINGS, with how full the DVR is (◀ ▶ sort by date or title), FUTURE RECORDINGS (OK cancels one) and SET A RECORDING, where ◀ ▶ pick a channel and a program. Recording needs the Tape Deck plug-in.
+
+Its settings are under GUIDE & TIME MACHINE › GUIDE › ON DEMAND: switch it off, the rental period, prices, how new a New Release is, and the preview length.
