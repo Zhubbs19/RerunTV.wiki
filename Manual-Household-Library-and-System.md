@@ -135,3 +135,13 @@ Got an old tape or a rip with shows, commercials and bumpers all run together? T
 **STEP 3:** Send the clips straight into RerunTV: episodes onto a channel, commercials and bumpers into the ad pool. COMBINE CLIPS does the opposite and joins clips into one file.
 
 **NOTE:** The Splicer needs FFmpeg (see the FFmpeg Transcode plugin). Runs wait in a queue and carry on while you do other things.
+
+## 6.15 Setup on the Desk Monitor
+
+If the TV is a second screen on your computer, setup can open on the computer’s own screen while the TV keeps playing. Switch on SETUP ON THE DESK MONITOR (PICTURE & SOUND › SCREEN). It needs two screens; with one, setup opens as usual.
+
+S, the setup button or a menu then opens setup in its own window on a screen that is not the TV’s. Changes show up on the TV as you make them. PREVIEW and WATCH FROM HERE play on the TV with a FROM THE DESK banner; press S on the TV to go back to live. CLOSE (or WATCH TV) puts the window away.
+
+Its other settings: DESK MONITOR picks the screen; OPEN SETUP THERE FROM chooses keyboard and mouse only (a remote or controller still opens setup on the TV), everything, or only the SETUP ON THE DESK button in the TV menu; OPEN IT WHEN RERUNTV STARTS keeps it beside the TV from the start; WHEN THE DESK WINDOW CLOSES keeps the TV on what it is showing or takes it back to live.
+
+**NOTE:** These settings can only be changed on the computer itself, not from the companion app or another device.

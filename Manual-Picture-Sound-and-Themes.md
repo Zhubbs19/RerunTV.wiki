@@ -31,3 +31,15 @@ It has a few pages of its own: SEARCH with an on-screen keyboard (each show is l
 This setup screen changes too: it shows the setting you are on and what it does at the top, instead of a line of help under every row.
 
 **TIP:** In a desktop window the layout uses smaller type, so the guide fits about twice as many channels. TV mode keeps type you can read from across the room.
+
+## 5.4 Watching With a Remote or Controller
+
+Everything on the TV screen works with a remote or a game controller. Wherever you move, the spot you land on flashes briefly, the way a cable box redraws its highlight, so you can follow it from across the room.
+
+GUIDE OPENS AS (GUIDE & TIME MACHINE › GUIDE) chooses what GUIDE shows first: the mini guide over the picture, or the full page of listings with the picture in a corner. AUTOMATIC opens the full page in TV mode and the mini guide at a desk. FULL PAGE GUIDE and DOCK GUIDE in the TV menu switch it while the guide is open.
+
+In the time machine, PICK A DATE opens as a page of rows when you are using a remote: DAY, TIME, PROGRAM and CHANNEL. ◀ ▶ change the row you are on (on PROGRAM they step from show to show, and ◀ first goes back to the start of the one you are in), CH ▲ or RB moves a month ahead, CH ▼ or LB a month back, and OK on any row goes there. With a mouse and keyboard the month calendar opens instead.
+
+Browsing channels in the banner (OK, then ◀ ▶) shows a tab reading PREVIEW, which channel is still playing, and OK WATCH. The picture stays on the channel you were watching until you press OK.
+
+REMOTE BUTTON SOUND (PICTURE & SOUND › SOUND) adds a short beep or click to every remote or controller press. Channel and volume buttons keep their own sounds. It is off unless you turn it on.

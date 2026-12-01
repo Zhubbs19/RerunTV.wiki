@@ -127,5 +127,6 @@ The larger reworks each started as a numbered design document in the repository:
 - [13. The cable-guide layout](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/13-cable-guide-layout.md)
 - [14. Settings: one registry, one home per idea](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/14-settings-registry-and-restructure.md)
 - [15. Full setup with a remote, and a couch file picker](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/15-remote-setup-and-couch-picker.md)
+- [16 — Setup on the desk monitor](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/16-desk-setup-window.md)
 
 Next: [Development](Development) · [Plugin Development](Plugin-Development)
