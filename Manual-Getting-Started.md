@@ -26,7 +26,7 @@ Don't feel like you need to read this all at once. Most people just build their 
 
 **NOTE:** You can rename a channel or change its number any time by clicking directly on its NAME or NUMBER in the list.
 
-**TIP:** Turning on Shuffle order (a channel’s OVERVIEW page) mixes up the playback order once. It won't keep re-shuffling every time the channel loops — uncheck and recheck it whenever you want a new shuffle.
+**TIP:** PLAY ORDER (a channel’s CONTENT › ORDER card) shuffles the lineup. On its own the shuffled order stays the same every time the channel loops; with START THE LINEUP OVER EACH DAY set, it is a new order every day.
 
 **STEP 4:** When you're ready, click "START WATCHING" in the bottom-right corner to leave this screen and start watching. That's it!
 
