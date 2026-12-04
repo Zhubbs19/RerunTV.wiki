@@ -157,3 +157,13 @@ While a rental plays, OK or Space pauses, ◀ ▶ skip back 10 seconds or ahead 
 DVR (same menus) lists MY RECORDINGS, with how full the DVR is (◀ ▶ sort by date or title), FUTURE RECORDINGS (OK cancels one) and SET A RECORDING, where ◀ ▶ pick a channel and a program. Recording needs the Tape Deck plug-in.
 
 Its settings are under GUIDE & TIME MACHINE › GUIDE › ON DEMAND: switch it off, the rental period, prices, how new a New Release is, and the preview length.
+
+## 6.17 Importing Media and Show Memory
+
+LIBRARY › IMPORT adds a folder or a drive in one guided page: it scans it, sorts what it found into series, movies, music videos, shorts, commercials, bumpers, station IDs and promos, lists what needs tidying (duplicates, episodes in parts, two episodes in one file, missing episodes, extras, odd files), fills details from the files’ own .nfo files and tags, files the ads, bumpers, station IDs and promos into the ad pool, and suggests channels: one per series with enough episodes, plus movies, music videos and shorts. Nothing on disk is moved or renamed, and nothing airs until APPLY IMPORT, which is one undo step. Importing the same folder again offers only what’s new.
+
+Half-hour files that hold two stories can air each story on its own (LOOK FOR TWO STORIES): each becomes a part of its file, nothing re-encoded, and the two from one file stay together.
+
+SHOW MEMORY learns each series an import accepts: its theme, its credits music and the sound of every episode. The next time, a file is recognised by its sound, whatever it is called: a copy of a known episode as exactly that episode, a new episode by the show’s theme. EXPORT a show to share what it learned (never your files), FORGET it, or IMPORT A SHOW from another box.
+
+Imported folders are watched: every hour new files there are catalogued and recognised. With ADD NEW EPISODES OF KNOWN SHOWS TO THEIR CHANNEL WITHOUT ASKING on, a new episode joins the end of its show’s channel, and what is on now stays on. A newly added episode reads NEW EPISODE on its first airing.

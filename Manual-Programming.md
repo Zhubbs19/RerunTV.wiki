@@ -63,3 +63,21 @@ PLAY ORDER (a channel’s CONTENT › ORDER, or a block’s SETTINGS › ORDER) 
 A weekday block can air ONE EPISODE PER DAY (its mode on the block card), and a block can CARRY another channel for its hours. A date-range block can start on a holiday that moves: Easter, Mother’s Day, Memorial Day, Father’s Day, Labor Day, Thanksgiving or Super Bowl Sunday. Outside broadcast hours a channel can show a test pattern or carry another channel overnight.
 
 BREAKS › AD BREAKS can fill each break to about a length, cap commercial minutes per hour, and keep the first break a few minutes into a show. BREAKS › STATION BREAKS can air station IDs and trivia between programs (the show waits) and trivia inside each ad break. An entry in the pool can air only in a season.
+
+## 4.8 Formats, Breaks Filled to the Second and How Often Each Ad Airs
+
+A FORMAT (BREAKS › FORMATS) is a named slot type the way a station laid out a half hour: a sitcom, drama hour, movie, news, kids’ or talk slot, by era from the 1960s to the 2010s, or a cable rerun. It sets how much of the slot is program, how many breaks there are and how long each is, a cold open before the first break, a station ID in the break after the program, and kids’ rules (bumpers around every break, an hourly ad limit). Pick one for the box, a channel or a block with FORMAT on FIT TO TIME SLOTS; Auto keeps your own settings. COPY a built-in one to make your own.
+
+With SIZE BREAKS TO WHAT THE AD POOL CAN FILL on, a fitted break is set to a length your ads add up to exactly, and the end credits (then a slightly faster program) make up the difference. Each ad in the pool can say how often it airs (AIRS: more, normal, less, rarely), and a channel or block can say the same for any ad. On the TV, the I card’s AIR MORE, AIR LESS and NEVER HERE buttons do it for the ad on screen.
+
+A title can be part of a file: its own in and out points, so one story out of a two-story episode can air on its own. TITLES › ACT BREAKS places a fitted program’s breaks exactly where its act breaks are.
+
+## 4.9 Intros, Credits and Cutting to Fit
+
+FIND FADES (BREAKS › AD BREAKS) and FIND ACT BREAKS (a channel’s TITLES) now also read each file’s chapters, where its program really ends, and, with FIND INTROS AND CREDITS BY COMPARING A SERIES’ EPISODES on, compare each episode with the others in its series: what they share near the start is the title sequence, near the end the credits and trailing logo cards, and clips from another episode at the start a recap. Each file is read once, a few seconds per episode, and the results are kept.
+
+LOOK FOR CREDITS OVER PICTURE adds a weaker check for a credits roll or lines of text over a scene. ANALYSE NEW FILES IN THE BACKGROUND reads every unread show one at a time (off at first: a big library takes many hours).
+
+Anything found with too little certainty waits in LIBRARY › REVIEW › MARKS TO CHECK, with a small player and a scrub bar: ACCEPT it, MOVE it (START HERE / END HERE) or REJECT it. A mark you checked is never changed by the next analysis. ASK ME TO CHECK MARKS sets how sure a mark must be to skip this.
+
+CUTTING TO FIT (BREAKS › FIT TO TIME SLOTS) can cut the recap, shorten or cut the title sequence, cut the end credits to their last card, cut a scene after the credits, and cut trailing logo cards, only when a program needs the time or every time, in an order you choose. The tag (the scene between the last act and the credits) is never cut. A format can set these too: the cable rerun format cuts the recap and shortens the theme.
