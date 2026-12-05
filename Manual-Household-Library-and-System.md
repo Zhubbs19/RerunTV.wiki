@@ -126,7 +126,7 @@ The preset creator lets you make your own: slots of programs by kind, genre, era
 
 ## 6.14 The Video Splicer
 
-Got an old tape or a rip with shows, commercials and bumpers all run together? The SPLICER (LIBRARY › SPLICER) cuts it into separate clips, sorted by length into episodes, commercials and bumpers. The recording itself is never changed.
+Got an old tape or a rip with shows, commercials and bumpers all run together? The Video Splicer (LIBRARY › IMPORT › RECORDINGS) cuts it into separate clips, sorted by length into episodes, commercials and bumpers. The recording itself is never changed.
 
 **STEP 1:** Pick the recording under SPLIT A RECORDING. PREVIEW CUTS finds the cuts (black frames, silence, hard picture changes) and opens them in an editor; REVIEW CUTS adds a before-and-after picture of every cut; SPLIT cuts straight away with no editing.
 
@@ -134,7 +134,7 @@ Got an old tape or a rip with shows, commercials and bumpers all run together? T
 
 **STEP 3:** Send the clips straight into RerunTV: episodes onto a channel, commercials and bumpers into the ad pool. COMBINE CLIPS does the opposite and joins clips into one file.
 
-**NOTE:** The Splicer needs FFmpeg (see the FFmpeg Transcode plugin). Runs wait in a queue and carry on while you do other things.
+**NOTE:** The Splicer needs FFmpeg (see the FFmpeg Transcode plugin). Its runs wait in a queue and carry on while you do other things; they are listed in JOBS with the rest of the analysis, splits and exports.
 
 ## 6.15 Setup on the Desk Monitor
 
@@ -165,5 +165,11 @@ LIBRARY › IMPORT adds a folder or a drive in one guided page: it scans it, sor
 Half-hour files that hold two stories can air each story on its own (LOOK FOR TWO STORIES): each becomes a part of its file, nothing re-encoded, and the two from one file stay together.
 
 SHOW MEMORY learns each series an import accepts: its theme, its credits music and the sound of every episode. The next time, a file is recognised by its sound, whatever it is called: a copy of a known episode as exactly that episode, a new episode by the show’s theme. EXPORT a show to share what it learned (never your files), FORGET it, or IMPORT A SHOW from another box.
+
+Show memory also keeps the picture of each show’s title sequence, so a file whose sound it can’t place is recognised by its first minutes. TEACH a show from one of its files: its title sequence and credits open on the marks editor’s lane to move or add, and a second story is a split. NOT THIS SHOW refuses a file, and the refusal is kept. DETAILS lists everything it remembers, with FORGET by part.
+
+RECORDINGS: a tape or rip with shows, commercials and bumpers back to back is spotted at import (named like one, or say IS IT A RECORDING?) and split into its pieces, which become parts of the one file. Ad memory recognises its commercials on any later tape and offers a sharper copy; station memory remembers its bumpers under the station you type. The tape can air as recorded, with fresh ads in its own breaks or as the program only, MAKE A FORMAT measures its breaks into a format, and EDIT PIECES opens it in the marks editor. The RECORDINGS tab beside FOLDERS is the Video Splicer (6.14).
+
+JOBS, under the import and on the Splicer page, lists everything reading or writing media: reading recordings and shows, FIND FADES, background analysis, and the Splicer’s finds, splits and exports, with CANCEL while running and OPEN FOLDER after.
 
 Imported folders are watched: every hour new files there are catalogued and recognised. With ADD NEW EPISODES OF KNOWN SHOWS TO THEIR CHANNEL WITHOUT ASKING on, a new episode joins the end of its show’s channel, and what is on now stays on. A newly added episode reads NEW EPISODE on its first airing.

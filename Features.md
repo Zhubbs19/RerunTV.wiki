@@ -72,7 +72,11 @@
 - **LIBRARY › IMPORT and show memory** — one guided page sorts a folder into series, movies,
   ads and bumpers, finds duplicates and missing episodes, fills the ad pool and suggests
   channels; each show's sound is learned so its next files are recognised whatever they are
-  called, two-story files can air each story on its own, and watched folders add new episodes
+  called (or by its title sequence's picture), shows can be taught from one file, two-story files
+  can air each story on its own, and watched folders add new episodes. Tapes with their ads
+  are split into pieces without re-encoding, their ads and stations remembered for the next
+  tape, and aired as recorded or with fresh ads; one marks editor and one JOBS list serve
+  the importer, the Video Splicer and REVIEW
 - **Interactive Show & Ad Flow Builder** — a timeline canvas for scripting exactly when
   interstitials fire around a piece of content, with its own simulator
 - **Air Check resolver console** — inspect source, schedule block, show position, break
@@ -102,7 +106,7 @@
   (pretend prices, nothing charged): movies and shows by category, per-channel premium shelves,
   show packages, previews, and My Rentals with Resume and Restart, played on CH 1000 with pause
   and skip. DVR screens list recordings, future recordings and Set a Recording
-- **Video Splicer** (LIBRARY › SPLICER) — cut a taped or ripped compilation into separate
+- **Video Splicer** (LIBRARY › IMPORT › RECORDINGS) — cut a taped or ripped compilation into separate
   episode, commercial and bumper clips by finding black frames, silence, hard picture
   changes or a recurring logo card. A cut editor with a player and timeline lets you
   move, add and drop cuts, name and number episodes, and skip commercials that aired
