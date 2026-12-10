@@ -132,5 +132,7 @@ The larger reworks each started as a numbered design document in the repository:
 - [18 — Settings pages and the overlay editor, rebuilt for finding things](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/18-settings-pages-and-overlay-editor.md)
 - [19 — Station personality: eras that program, holiday takeovers, affiliates and sign-off](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/19-station-personality.md)
 - [20 — Programming like a real station](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/20-real-station-programming.md)
+- [21 · An MCP server for the box](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/21-mcp-server.md)
+- [22 — Three skins: one layout for Classic '05, HD '15 and Cloud '16](https://github.com/Zhubbs19/RerunTV/blob/master/docs/design/22-three-skins.md)
 
 Next: [Development](Development) · [Plugin Development](Plugin-Development)

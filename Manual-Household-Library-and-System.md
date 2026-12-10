@@ -98,7 +98,7 @@ A second switch, SHUT DOWN THE PC WHEN THE BOX IS TURNED OFF, makes the box's ow
 
 The HOUSEHOLD section is for sharing the box. WHO'S WATCHING holds a profile per person: favorites, hidden channels, reminders, recordings, resume points and viewing history belong to the selected profile, while the channels and programming stay shared.
 
-MY SHOWS & DVR lists what this profile has asked to record. In the guide, pick a program and choose RECORD ONCE or RECORD SERIES. Click QUOTA to cap the space recordings use, KEEP to hold only the newest few episodes of each series, and SIMULATED TUNERS to limit how many recordings can happen at once, the way a real DVR could.
+ON DEMAND & DVR › DVR lists what this profile has asked to record. In the guide, pick a program and choose RECORD ONCE or RECORD SERIES. Click QUOTA to cap the space recordings use, KEEP to hold only the newest few episodes of each series, and SIMULATED TUNERS to limit how many recordings can happen at once, the way a real DVR could.
 
 WATCH TOGETHER starts a shared session that another screen on your network can JOIN, so both stay on the same channel.
 
@@ -156,11 +156,11 @@ While a rental plays, OK or Space pauses, ◀ ▶ skip back 10 seconds or ahead 
 
 DVR (same menus) lists MY RECORDINGS, with how full the DVR is (◀ ▶ sort by date or title), FUTURE RECORDINGS (OK cancels one) and SET A RECORDING, where ◀ ▶ pick a channel and a program. Recording needs the Tape Deck plug-in.
 
-Its settings are under GUIDE & TIME MACHINE › GUIDE › ON DEMAND: switch it off, the rental period, prices, how new a New Release is, and the preview length.
+Its settings are under ON DEMAND & DVR › ON DEMAND: switch it off, the rental period, prices, how new a New Release is, and the preview length.
 
 ## 6.17 Importing Media and Show Memory
 
-LIBRARY › IMPORT adds a folder or a drive in one guided page: it scans it, sorts what it found into series, movies, music videos, shorts, commercials, bumpers, station IDs and promos, lists what needs tidying (duplicates, episodes in parts, two episodes in one file, missing episodes, extras, odd files), fills details from the files’ own .nfo files and tags, files the ads, bumpers, station IDs and promos into the ad pool, and suggests channels: one per series with enough episodes, plus movies, music videos and shorts. Nothing on disk is moved or renamed, and nothing airs until APPLY IMPORT, which is one undo step. Importing the same folder again offers only what’s new.
+LIBRARY › IMPORT adds a folder or a drive in one guided page: it scans it, sorts what it found into series, movies, music videos, shorts, commercials, bumpers, station IDs and promos, lists what needs tidying (duplicates, episodes in parts, two episodes in one file, missing episodes, extras, odd files), fills details from the files’ own .nfo files and tags, files the ads, bumpers, station IDs and promos into the ad pool, and suggests channels: one per series with enough episodes, plus movies, music videos and shorts, and (unticked) a kids’, genre or decade channel when several shows share one. Nothing on disk is moved or renamed unless you ask, and nothing airs until APPLY IMPORT, which is one undo step. Importing the same folder again offers only what’s new.
 
 Half-hour files that hold two stories can air each story on its own (LOOK FOR TWO STORIES): each becomes a part of its file, nothing re-encoded, and the two from one file stay together.
 
@@ -173,3 +173,15 @@ RECORDINGS: a tape or rip with shows, commercials and bumpers back to back is sp
 JOBS, under the import and on the Splicer page, lists everything reading or writing media: reading recordings and shows, FIND FADES, background analysis, and the Splicer’s finds, splits and exports, with CANCEL while running and OPEN FOLDER after.
 
 Imported folders are watched: every hour new files there are catalogued and recognised. With ADD NEW EPISODES OF KNOWN SHOWS TO THEIR CHANNEL WITHOUT ASKING on, a new episode joins the end of its show’s channel, and what is on now stays on. A newly added episode reads NEW EPISODE on its first airing.
+
+An episode in parts plays as one program, its parts back to back even on a shuffled channel. A file holding two episodes (S01E05-E06) can air as two: FIND WHERE THEY SPLIT looks for a chapter or a fade near its middle. With LOOK UP MISSING DETAILS ONLINE switched on, a metadata plugin (TVmaze Episodes, TMDB Metadata) fills episode titles, descriptions and genres a file doesn’t have; nothing you set is replaced.
+
+READ TITLE CARDS (Read title cards to name stories: Windows OCR or a plugin) reads each story’s title card and names it from the show’s episode list; stories can then be paired in order. Show memory also remembers each story’s card by its picture, so a copy with different sound is still known. With Offer to rename files on, Organise files lists each rename into Show/Season folders first and moves only what you tick; UNDO RENAMES on the IMPORT page puts every file back, and the channels follow.
+
+## 6.18 AI Assistants (Claude Code and MCP)
+
+An AI assistant on this computer, such as Claude Code, can look at your box through RerunTV’s MCP server: the lineup, what is on now and why, when a show airs next, any channel’s schedule, the guide, the grid, the library and its saved queries, formats, dayparts, settings and the ad pool with its traffic details. It can also try a grid booking and show what would change, without changing anything. Switch on LET AI ASSISTANTS READ THIS BOX (SYSTEM › NETWORK › AI ASSISTANTS) and restart RerunTV. It only answers programs on this computer, never other devices.
+
+Run the command shown under CONNECT CLAUDE CODE once in a terminal (claude mcp add reruntv -- "…\RerunTV.exe" --mcp). Then ask the assistant to pair with the READ code shown there. It keeps its pairing until you press FORGET PAIRED. It can also read a channel’s program log and explain why something is on.
+
+LET THEM CHANGE IT TOO adds a WRITE code. An assistant paired with it can tune the TV, book, edit, move and remove grid slots and specials, change when a block airs, set an ad’s traffic details, tag and name library items, change the settings a phone remote may change, and give a channel or block its own value for a setting that can differ per channel. Plug-ins, network, updates, the PIN lock and PC power can only be changed here, and an assistant can never switch its own access on. Its changes are not in this screen’s UNDO; ask it to change them back, or edit them here.

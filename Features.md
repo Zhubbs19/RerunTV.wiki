@@ -91,7 +91,7 @@
   missing titles, and unambiguous renames; automatic removal remains separately opt-in
 - **Program details from your files** — episode titles, descriptions, ratings, series names
   and posters read from `.nfo` files beside your media and from tags inside the files
-  (TITLES › AUTO-FILL, or LIBRARY › SYNC for every channel); only empty details are filled
+  (TITLES › AUTO-FILL, or LIBRARY › SYNC & TAGS for every channel); only empty details are filled
 - **Media library** (LIBRARY) — a catalogue of every linked file, tag suggestions grouped by
   series, and smart channels built from a saved search, always previewed before anything on
   air changes. Nothing on disk is moved or renamed
@@ -148,14 +148,13 @@
   right alongside your own channels
 - **Plugin developer diagnostics** — registration/capability inventory, bounded main and
   renderer logs, reload status, and redacted JSON support bundles
-- **A cable-box layout in two skins** — HD (black, square, blue focus) and Classic (blue, rounded,
-  yellow focus), modelled on a mid-2000s digital cable box: the guide keeps live TV in its corner,
-  a channel banner and Mini Guide over the picture, Quick and Main menus, Search with an on-screen
-  keyboard, Listings by Channel, Messages, and a matching Channel Setup. New installs start on HD.
-- **13 themes** spanning five decades of TV/cable-box UI — from a 1970s wood-console set
-  through an '80s UHF public-access look, a '94 scrolling guide, '90s network and early-2000s
-  satellite menus, the two cable-box skins above, and a 2016-style cloud guide. Themes can change guide
-  density, preview composition, focus behavior, palette, SFX, and (where it fits the era) a physical border/bezel image.
+- **One cable-box layout in three skins** — Classic '05 (blue, rounded, yellow focus, 4:3), HD '15
+  (black, square, blue focus, 16:9) and Cloud Guide '16 (dark navy, tabs along the top, posters,
+  rounded cells), modelled on digital cable boxes from the mid-2000s to the mid-2010s: the guide keeps
+  live TV in its corner, a channel banner and Mini Guide over the picture, Quick and Main menus, Search
+  with an on-screen keyboard, Listings by Channel, Messages, and a matching Channel Setup whose
+  switches and choices follow the skin. New installs start on HD. A theme plug-in made before the
+  skins draws in the HD layout in its own colours.
 
 **Shipped as plugins** (install/remove from the **PLUGINS** tab — drop a folder in, or
 install a `.zip` — or write your own, see [`PLUGIN_DEVELOPMENT.md`](https://github.com/Zhubbs19/RerunTV/blob/master/PLUGIN_DEVELOPMENT.md)):
